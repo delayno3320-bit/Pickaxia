@@ -7,7 +7,7 @@ game files that its Download buttons point to.
 What's in here:
 
 - `index.html`: the download page. The pictures are built into it.
-- `play/index.html`: the browser version of the game, for phones, tablets and Macs.
+- `play.html`: the browser version of the game, for phones, tablets and Macs.
 
 ## 1. Make the repository
 
@@ -17,7 +17,7 @@ What's in here:
 ## 2. Upload the website
 
 1. On the new repository's page, click **uploading an existing file** (or **Add file**, then **Upload files**).
-2. Drag in `index.html`, `README.md` and the whole `play` folder.
+2. Drag in `index.html`, `play.html` and `README.md`.
 3. Click **Commit changes**.
 
 ## 3. Turn on GitHub Pages
@@ -36,8 +36,8 @@ The game files are too big to go in the repository itself, so they go in a relea
    **Create a new release**.
 2. Click **Choose a tag**, type `v1.0.0`, and choose **Create new tag**.
 3. Title it `Pickaxia 1.0.0`.
-4. Drag `Pickaxia-Windows.zip` and `Pickaxia-Linux.tar.gz` into the box that
-   says **Attach binaries**. Wait until both finish uploading.
+4. Drag `Pickaxia-Windows.zip` into the box that says **Attach binaries**.
+   Wait until it finishes uploading.
 5. Click **Publish release**.
 
 That's it. Each Download button fetches its file from your newest release.
@@ -47,6 +47,9 @@ sends phone and Mac visitors to the browser version.
 **Keep the file names exactly as they are**, because the buttons look for those names.
 
 ## Later
+
+- **The Linux app:** add `Pickaxia-Linux.zip` to the release, then change `linux: false`
+  to `linux: true` near the bottom of `index.html`.
 
 - **A new version:** make a new release (for example `v1.1.0`) with files of the
   same names. The buttons switch to it by themselves. Also change
